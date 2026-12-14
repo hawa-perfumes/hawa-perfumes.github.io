@@ -384,6 +384,26 @@
         text-align: center; font-size: 0.88rem; font-weight: 300;
       }
 
+      /* ---------- Social icons (header / contact / footer) ---------- */
+      .chip svg { width: 19px; height: 19px; flex: none; }
+      .chip.soon { color: var(--muted); cursor: default; }
+      .chip.soon:hover { border-color: var(--line); color: var(--muted); transform: none; box-shadow: none; }
+      .chip .soon-tag {
+        font-size: 0.74rem; font-weight: 700; color: var(--accent);
+        background: var(--accent-tint); border-radius: 999px; padding: 0.05rem 0.55rem;
+      }
+      .hnav a.soc-ic, .hnav span.soc-ic {
+        width: 2.5rem; height: 2.5rem; padding: 0; border-radius: 50%;
+        border: 1px solid var(--line); background: var(--card);
+        display: inline-flex; align-items: center; justify-content: center;
+      }
+      .hnav a.soc-ic:hover { border-color: var(--accent); color: var(--accent); }
+      .hnav .soc-ic svg { width: 19px; height: 19px; }
+      .hnav span.soc-ic { color: var(--faint); }
+      @media (max-width: 900px) { .hnav a.soc-ic, .hnav span.soc-ic { display: inline-flex; } }
+      @media (max-width: 640px) { .hnav span.soc-ic { display: none; } }
+      footer .soc-note { color: #9fb3a4; }
+
       /* ---------- Floating WhatsApp ---------- */
       .wa-float {
         position: fixed; inset-inline-end: 1.1rem; z-index: 60;
@@ -413,6 +433,12 @@
         <nav class="hnav end" aria-label="روابط سريعة">
           <a href="#journal">الدفتر</a>
           <a href="#faq">الأسئلة الشائعة</a>
+          <a class="soc-ic" href="https://www.instagram.com/hawa.parfumes/" target="_blank" rel="noopener" aria-label="إنستجرام هوا — @hawa.parfumes">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.2"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.3" cy="6.7" r="0.7" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <span class="soc-ic" title="فيسبوك — قريبًا" aria-label="فيسبوك — قريبًا">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.6 21.5v-7.1h2.38l.36-2.77H13.6V9.86c0-.8.22-1.35 1.37-1.35h1.47V6.03c-.25-.03-1.12-.11-2.13-.11-2.11 0-3.56 1.29-3.56 3.66v2.05H8.36v2.77h2.39v7.1a10 10 0 0 0 2.85 0z"/></svg>
+          </span>
           <a class="cta" href="https://wa.me/201013569825?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%B9%D8%B7%D9%88%D8%B1%20%D9%87%D9%88%D8%A7" target="_blank" rel="noopener">اطلب الآن</a>
         </nav>
       </div>
@@ -828,6 +854,14 @@
           واتساب: <span dir="ltr">+20 101 356 9825</span>
         </a>
         <div class="socials">
+          <a class="chip" href="https://www.instagram.com/hawa.parfumes/" target="_blank" rel="noopener" aria-label="إنستجرام هوا — @hawa.parfumes">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.2"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.3" cy="6.7" r="0.7" fill="currentColor" stroke="none"/></svg>
+            إنستجرام <span class="ltr">@hawa.parfumes</span>
+          </a>
+          <span class="chip soon" aria-label="فيسبوك — قريبًا">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.6 21.5v-7.1h2.38l.36-2.77H13.6V9.86c0-.8.22-1.35 1.37-1.35h1.47V6.03c-.25-.03-1.12-.11-2.13-.11-2.11 0-3.56 1.29-3.56 3.66v2.05H8.36v2.77h2.39v7.1a10 10 0 0 0 2.85 0z"/></svg>
+            فيسبوك <span class="soon-tag">قريبًا</span>
+          </span>
           <a class="chip" href="https://www.tiktok.com/@hawa.perfumes" target="_blank" rel="noopener">تيك توك <span class="ltr">@hawa.perfumes</span></a>
           <a class="chip" href="#bio">انسخ البايو الجاهز</a>
         </div>
@@ -864,6 +898,8 @@
             <h4>تواصل معنا</h4>
             <ul>
               <li><a href="https://wa.me/201013569825" target="_blank" rel="noopener">واتساب <span class="ltr">+20 101 356 9825</span></a></li>
+              <li><a href="https://www.instagram.com/hawa.parfumes/" target="_blank" rel="noopener">إنستجرام <span class="ltr">@hawa.parfumes</span></a></li>
+              <li><span class="soc-note">فيسبوك — قريبًا</span></li>
               <li><a href="https://www.tiktok.com/@hawa.perfumes" target="_blank" rel="noopener">تيك توك <span class="ltr">@hawa.perfumes</span></a></li>
               <li><a href="#notify">قائمة الإطلاق</a></li>
               <li><a href="#bio">البايو الجاهز</a></li>
